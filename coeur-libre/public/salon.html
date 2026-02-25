@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>COEUR LIBRE — Salon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-photo"></div>
+
+  <div class="container">
+    <div class="card chat">
+      <div class="chatHead">
+        <div>
+          <div style="font-weight:900" id="roomName">Salon</div>
+          <div class="small" id="roomMeta"></div>
+        </div>
+        <button class="btn secondary" id="backBtn">← Salons</button>
+      </div>
+
+      <div class="messages" id="messages"></div>
+
+      <form class="chatForm" id="chatForm">
+        <input id="chatInput" placeholder="Écris ton message…" maxlength="400" autocomplete="off" />
+        <button class="btn" type="submit">Envoyer</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

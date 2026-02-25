@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>COEUR LIBRE — Salons</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-photo"></div>
+
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div class="logo"><span>💗</span></div>
+        <div class="title">
+          <h1>COEUR LIBRE</h1>
+          <p>Parle vrai. Aime librement.</p>
+        </div>
+      </div>
+      <div id="userPill" class="badge"></div>
+    </div>
+
+    <div class="grid">
+      <div class="card pad">
+        <h2 class="h2">Salons publics</h2>
+        <p class="small">Clique sur un salon pour entrer.</p>
+        <div id="roomsList" class="list"></div>
+      </div>
+
+      <div class="card pad">
+        <h2 class="h2">Connectés</h2>
+        <p class="small">Lance un DM depuis la liste.</p>
+        <div id="onlineUsers" class="list"></div>
+        <div style="margin-top:12px">
+          <button class="btn secondary" id="logoutBtn" type="button">Se déconnecter</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
